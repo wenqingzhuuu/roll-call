@@ -14,7 +14,7 @@ export default function TimelineNode({ event, expanded, onClick }) {
       <span className={`tl-node__circle${event.solidCircle ? ' tl-node__circle--solid' : ''}`}>
         {!event.solidCircle && (
           <img
-            src={event.image || '/images/emblem-placeholder.png'}
+            src={event.image || (import.meta.env.BASE_URL + 'images/emblem-placeholder.png')}
             alt=""
             className="tl-node__img"
             draggable={false}

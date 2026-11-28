@@ -15,6 +15,8 @@ export const project = {
   subtitle: ['Hidden Histories:', 'The Royal Female', 'School of Art'],
 }
 
+const img = (name) => `${import.meta.env.BASE_URL}images/${name}`
+
 export const artists = [
   {
     id: 'elizabeth-southerden-thompson-butler',
@@ -54,7 +56,7 @@ export const artists = [
     topOffset: '8vh',
     artwork: { title: 'The Roll Call', year: '1874', medium: 'Oil on Canvas' },
     notes: ['Attended RFSA in 1862.'],
-    image: '/images/03.png',
+    image: img('03.png'),
     aspect: 'landscape',
   },
   {
@@ -94,7 +96,7 @@ export const artists = [
     topOffset: '18vh',
     artwork: { title: 'Portrait of a Milkmaid', year: '1894', medium: 'Watercolour on Paper' },
     notes: ['Attended RFSA in 1887 on scholarship.'],
-    image: '/images/01.png',
+    image: img('01.png'),
     aspect: 'portrait',
   },
   {
@@ -170,7 +172,7 @@ export const artists = [
     topOffset: '12vh',
     artwork: { title: 'Pelargoniums', year: 'Unknown', medium: 'Oil on canvas' },
     notes: ['Attended RFSA from 1874–1882.'],
-    image: '/images/06.png',
+    image: img('06.png'),
     aspect: 'landscape',
   },
   {
@@ -231,7 +233,7 @@ export const artists = [
     topOffset: '26vh',
     artwork: { title: "Sketch of Captain Cook's cottage, Staithes, Yorks", year: 'Between 1890 and 1910', medium: null },
     notes: ['Attended the RFSA; won prizes for flower studies in 1880.'],
-    image: '/images/04.png',
+    image: img('04.png'),
     aspect: 'portrait',
   },
 ]

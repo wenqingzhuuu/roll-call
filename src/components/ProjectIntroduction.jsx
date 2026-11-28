@@ -31,7 +31,7 @@ export default function ProjectIntroduction() {
 
       <motion.img
         className="intro__emblem"
-        src="/images/emblem-placeholder.png"
+        src={import.meta.env.BASE_URL + 'images/emblem-placeholder.png'}
         alt="School emblem"
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}

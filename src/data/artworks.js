@@ -7,6 +7,8 @@
 // based on the sources listed; where the archive image cannot be described from
 // a reliable record, the section is left empty.
 
+const img = (name) => `${import.meta.env.BASE_URL}images/${name}`
+
 export const artworks = [
   {
     id: 'the-roll-call',
@@ -17,7 +19,7 @@ export const artworks = [
     medium: 'Oil on canvas',
     dimensions: '93.3 × 183.5 cm',
     location: 'Royal Collection, London (RCIN 405915)',
-    image: '/images/03.png',
+    image: img('03.png'),
     shortDescription:
       'An oil painting of a line of battle-weary Grenadier Guards answering roll call in the snow after the Crimean War. Exhibited to a sensation at the Royal Academy in 1874, it made the artist’s reputation and was acquired by Queen Victoria.',
     fullDescription:
@@ -43,7 +45,7 @@ export const artworks = [
     medium: 'Watercolour on paper',
     dimensions: '23.5 × 21.5 cm',
     location: '',
-    image: '/images/01.png',
+    image: img('01.png'),
     shortDescription:
       'A small watercolour portrait of a milkmaid, signed and dated 1894. It is one of the documented watercolours by Ida Marion Kirkpatrick, who trained at the Royal Female School of Art and later in Paris.',
     fullDescription:
@@ -66,7 +68,7 @@ export const artworks = [
     medium: 'Oil on canvas',
     dimensions: '276 × 360 mm',
     location: 'Aberystwyth University School of Art Museum and Galleries, Wales',
-    image: '/images/06.png',
+    image: img('06.png'),
     shortDescription:
       'A still life in oil of a vase of pelargoniums — the flowering plants commonly known as geraniums — painted with a group of books. The painting is held by the Aberystwyth University School of Art Museum and Galleries.',
     fullDescription:
@@ -90,7 +92,7 @@ export const artworks = [
     medium: 'Watercolour on Bristol board',
     dimensions: '295 × 242 mm',
     location: 'National Library of New Zealand, Wellington (Alexander Turnbull Library, A-185-018)',
-    image: '/images/04.png',
+    image: img('04.png'),
     shortDescription:
       "A watercolour sketch of Captain Cook's cottage in the Yorkshire fishing village of Staithes, made between 1890 and 1910. It is held by the National Library of New Zealand.",
     fullDescription:

@@ -10,11 +10,13 @@
 // - `contentColour`: 'pink' for Royal Female School of Art history and
 //   institutional developments; 'dark' for the wider social, political and
 //   cultural history.
-// - `image`: path to a circular archival image (e.g. '/images/1.png').
+// - `image`: resolved via the `img()` helper, which prefixes the deployment base path.
 // - `solidCircle`: when true, the node shows an empty solid-colour circle
 //   (an intentional archival gap) instead of an image.
 // - `verificationStatus`: 'verified' | 'needs-review'. Uncertain claims are
 //   marked needs-review rather than treated as fact.
+
+const img = (name) => `${import.meta.env.BASE_URL}images/${name}`
 
 export const CATEGORIES = {
   social: { label: "Social & Women's Rights", shape: 'circle' },
@@ -37,7 +39,7 @@ const RFSA = {
 export const timelineEvents = [
   {
     id: '1832-great-reform-act',
-    image: '/images/1.png',
+    image: img('1.png'),
     year: 1832,
     title: 'The Great Reform Act',
     category: 'social',
@@ -57,7 +59,7 @@ export const timelineEvents = [
   },
   {
     id: '1842-foundation',
-    image: '/images/2.png',
+    image: img('2.png'),
     year: 1842,
     title: 'Foundation of the Female School of Art',
     category: 'school',
@@ -71,7 +73,7 @@ export const timelineEvents = [
   },
   {
     id: '1849-shirley-gower-street',
-    image: '/images/3.png',
+    image: img('3.png'),
     year: 1849,
     endYear: 1852,
     title: 'Shirley and the School’s Move to Gower Street',
@@ -120,7 +122,7 @@ export const timelineEvents = [
   },
   {
     id: '1909-closure',
-    image: '/images/6.png',
+    image: img('6.png'),
     year: 1909,
     title: 'Closure of the Royal Female School of Art',
     category: 'school',
@@ -161,7 +163,7 @@ export const timelineEvents = [
   },
   {
     id: '1918-representation-of-the-people-act',
-    image: '/images/8.png',
+    image: img('8.png'),
     year: 1918,
     title: 'Representation of the People Act',
     category: 'social',
@@ -195,7 +197,7 @@ export const timelineEvents = [
   },
   {
     id: '1928-equal-franchise-act',
-    image: '/images/10.png',
+    image: img('10.png'),
     year: 1928,
     title: 'Equal Franchise Act',
     category: 'social',
@@ -215,7 +217,7 @@ export const timelineEvents = [
   },
   {
     id: '1939-1945-second-world-war',
-    image: '/images/11.png',
+    image: img('11.png'),
     year: 1939,
     endYear: 1945,
     title: 'The Second World War',
