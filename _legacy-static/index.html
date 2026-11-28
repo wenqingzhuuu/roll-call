@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Royal Female School of Art — Archive</title>
+  <meta name="description" content="A digital archive of the women artists and designers of The Royal Female School of Art.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="nav">
+    <a class="brand" href="#top">The Royal Female School of Art</a>
+    <nav class="nav-links">
+      <a href="#index">Index</a>
+      <a href="#about">About</a>
+      <a href="#archive">Archive</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero__media" aria-hidden="true">
+        <figure class="fig fig--1" data-parallax="0.05" style="--rz:-7deg;">
+          <img src="images/placeholder-01.svg" alt="">
+          <figcaption>Fig. 01 — Portrait study</figcaption>
+        </figure>
+        <figure class="fig fig--2" data-parallax="-0.07" style="--rz:5deg;">
+          <img src="images/placeholder-02.svg" alt="">
+          <figcaption>Fig. 02 — Atelier, n.d.</figcaption>
+        </figure>
+        <figure class="fig fig--3" data-parallax="0.1" style="--rz:8deg;">
+          <img src="images/placeholder-03.svg" alt="">
+          <figcaption>Fig. 03 — Design study</figcaption>
+        </figure>
+      </div>
+
+      <div class="hero__text">
+        <p class="eyebrow" data-reveal>A Digital Archive</p>
+        <h1 class="hero__title" data-reveal>The Royal<br>Female School<br>of Art</h1>
+        <p class="hero__lede" data-reveal>Documenting the women artists and designers who trained and taught within its walls — recovered from the margins of art history.</p>
+        <a class="cta" href="#archive" data-reveal>Enter the archive <span>↓</span></a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+      <figure class="about__figure" data-parallax="0.04">
+        <img src="images/placeholder-04.svg" alt="">
+        <figcaption>Fig. 04 — The drawing room</figcaption>
+      </figure>
+      <div class="about__text">
+        <p class="eyebrow" data-reveal>About the archive</p>
+        <h2 class="section-title" data-reveal>Recovering a<br>forgotten history.</h2>
+        <div class="about__body" data-reveal>
+          <p>This archive gathers photographs, drawings, textiles and records from the school and its students, piecing together the lives of women whose names were too often left out of the official record.</p>
+          <p>Each entry is a beginning, not an end — the archive is designed to grow as new material comes to light.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- INDEX -->
+    <section class="index" id="index">
+      <div class="index__head" data-reveal>
+        <div>
+          <p class="eyebrow">Selected works</p>
+          <h2 class="section-title">The index</h2>
+        </div>
+        <p class="section-note">Sample entries — to be replaced with archival records as material is digitised.</p>
+      </div>
+
+      <ol class="index-list" id="indexList">
+        <li class="index-item" data-img="images/placeholder-02.svg">
+          <span class="index-num">01</span>
+          <span class="index-title">Study from the Antique</span>
+          <span class="index-meta">Graphite on paper · c. 1850</span>
+          <span class="index-arrow">↗</span>
+        </li>
+        <li class="index-item" data-img="images/placeholder-05.svg">
+          <span class="index-num">02</span>
+          <span class="index-title">Design for a Textile Panel</span>
+          <span class="index-meta">Ink and wash · c. 1872</span>
+          <span class="index-arrow">↗</span>
+        </li>
+        <li class="index-item" data-img="images/placeholder-06.svg">
+          <span class="index-num">03</span>
+          <span class="index-title">Portrait of a Student</span>
+          <span class="index-meta">Albumen print · c. 1865</span>
+          <span class="index-arrow">↗</span>
+        </li>
+        <li class="index-item" data-img="images/placeholder-01.svg">
+          <span class="index-num">04</span>
+          <span class="index-title">Study of Drapery</span>
+          <span class="index-meta">Chalk on paper · c. 1858</span>
+          <span class="index-arrow">↗</span>
+        </li>
+        <li class="index-item" data-img="images/placeholder-03.svg">
+          <span class="index-num">05</span>
+          <span class="index-title">Design for a Book Cover</span>
+          <span class="index-meta">Watercolour · c. 1890</span>
+          <span class="index-arrow">↗</span>
+        </li>
+      </ol>
+
+      <div class="hover-img" id="hoverImg" aria-hidden="true"><img src="" alt=""></div>
+    </section>
+
+    <!-- ARCHIVE / 2.5D GALLERY -->
+    <section class="archive" id="archive">
+      <div class="archive__head" data-reveal>
+        <div>
+          <p class="eyebrow">The archive</p>
+          <h2 class="section-title">A room of<br>layered records.</h2>
+        </div>
+        <p class="section-note">Move your cursor across the scene to tilt it in space.</p>
+      </div>
+
+      <div class="stage" id="stage">
+        <div class="stage__inner" id="stageInner">
+          <img class="stage__img" style="--x:4%;  --y:6%;  --rz:-6deg; --ry:-16deg; --z:-20px" src="images/placeholder-01.svg" alt="">
+          <img class="stage__img" style="--x:23%; --y:16%; --rz:4deg;  --ry:-8deg;  --z:10px"  src="images/placeholder-03.svg" alt="">
+          <img class="stage__img" style="--x:42%; --y:4%;  --rz:-2deg; --ry:2deg;   --z:40px"  src="images/placeholder-05.svg" alt="">
+          <img class="stage__img" style="--x:60%; --y:20%; --rz:6deg;  --ry:12deg;  --z:20px"  src="images/placeholder-02.svg" alt="">
+          <img class="stage__img" style="--x:8%;  --y:46%; --rz:5deg;  --ry:6deg;   --z:0px"   src="images/placeholder-04.svg" alt="">
+          <img class="stage__img" style="--x:66%; --y:50%; --rz:-5deg; --ry:-10deg; --z:-30px" src="images/placeholder-06.svg" alt="">
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p class="footer__line">An ongoing digital archive.</p>
+    <p class="footer__meta">The Royal Female School of Art · Placeholder preview</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
